@@ -1,9 +1,9 @@
 ## Group
 
-   * Sebastian Heinrich - E&I-Student - 
-   * Sebastian Kaestner -  E&I-Student - 
+   * Sebastian Heinrich - E&I-Student - Automatization
+   * Sebastian Kaestner -  E&I-Student - Automatization
    * Mailina Lohmann   -   E&I-Student - Automatization
-   * Patrick Mölk       -  E&I-Student - 
+   * Patrick Mölk       -  E&I-Student - Informatic Engeneering
    * Simon Stallbaum   -   E&I-Student - Automatization
 
 ***
