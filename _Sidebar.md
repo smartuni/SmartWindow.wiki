@@ -17,7 +17,7 @@
 
 ### [Hardware List](https://github.com/smartuni/SmartWindow/wiki/Hardware)
 
-* [MPL](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)		
+* [MPL3115A2](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)		
 * [SEN0114](https://github.com/smartuni/SmartWindow/wiki/SEN0114)
 * [LMV324](https://github.com/smartuni/SmartWindow/wiki/LMV324)	
 * [MQ_135](https://github.com/smartuni/SmartWindow/wiki/MQ_135)
