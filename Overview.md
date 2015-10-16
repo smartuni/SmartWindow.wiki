@@ -11,11 +11,11 @@
 ## Tasks
 
    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)
-   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastians)
+   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian, Sebastian)
    * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)
    * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Patrick, Simon)
-   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastians)
-   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastians)
+   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastian, Sebastian)
+   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastian, Sebastian)
    * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)
    * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)
 
