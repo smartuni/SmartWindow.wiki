@@ -1,5 +1,11 @@
 ## Homepage
 
+### Button
+
+* Automatic/Manuel
+* Open Window
+* Close Window
+
 ### Indication
 
 * Temperature
