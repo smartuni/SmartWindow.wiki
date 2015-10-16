@@ -9,20 +9,11 @@
 
 ### Tasks
 
-   * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)
-   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors)
-   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol)
-   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming)
-   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator)
-   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive)
-   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model)
-   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization)
-
-* concept designing (Mailina)
-* sensor reading (Sebastians)
-* communication protocol (Patrick)
-* Entscheidungslogik, software programming (Patrick, Simon)
-* actuator controlling (Sebastians)
-* send and recive of data (Sebastians)
-* model making (Simon)
-* visualization (Mailina)
+   * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)
+   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastians)
+   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)
+   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Patrick, Simon)
+   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastians)
+   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastians)
+   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)
+   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)
