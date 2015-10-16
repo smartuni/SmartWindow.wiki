@@ -2,7 +2,7 @@
 
 SmartWindow is a student project of the HAW Hamburg. 
 
-## Content
+### Content
 
 [**Overview**](https://github.com/smartuni/SmartWindow/wiki/Overview)
 * Groupe
