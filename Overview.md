@@ -6,6 +6,7 @@
    * Patrick Mölk       -  E&I-Student - 
    * Simon Stallbaum   -   E&I-Student - Automatization
 
+***
 
 ## Tasks
 
@@ -17,6 +18,8 @@
    * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastians)
    * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)
    * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)
+
+***
 
 ## Schedule
 
