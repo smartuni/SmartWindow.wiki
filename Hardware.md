@@ -1,15 +1,15 @@
 ## Sensors
 
-* Temperatur	
+* Temperature	
       * [MPL3115A2](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)
 
-* Feuchtigkeit	
+* Humidity	
       * [SEN0114](https://github.com/smartuni/SmartWindow/wiki/SEN0114)
 
-* Lautstärke		
+* Noise		
       * [LMV324](https://github.com/smartuni/SmartWindow/wiki/LMV324) Sparkfun Sound detector
 	
-* Luftqualität		
+* Air Quality		
       * [MQ_135](https://github.com/smartuni/SmartWindow/wiki/MQ_135) Gas Sensor	
 
 * GPS		
