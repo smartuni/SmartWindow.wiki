@@ -14,4 +14,6 @@
    * [Model](https://github.com/smartuni/SmartWindow/wiki/Model)
    * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization)
 
+***
+
 ### [Hardware List](https://github.com/smartuni/SmartWindow/wiki/Hardware)
