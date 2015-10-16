@@ -1,4 +1,4 @@
-### Group
+## Group
 
    * Sebastian Heinrich - E&I-Student - 
    * Sebastian Kaestner -  E&I-Student - 
@@ -7,7 +7,7 @@
    * Simon Stallbaum   -   E&I-Student - Automatization
 
 
-### Tasks
+## Tasks
 
    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)
    * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastians)
@@ -17,3 +17,9 @@
    * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastians)
    * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)
    * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)
+
+## Schedule
+
+![Schedule](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Zeitplan.jpg)
+
+Version 1.0 2.10.2015
