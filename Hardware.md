@@ -53,5 +53,13 @@ As you can see, we need at least we need I2C, ADC and UART to get the sensors wo
 The Atmel board isn't well supported by RIOT. There is no support for the sensors and actors. At the beginning we try to program it by ourselves. But it is hard to find information which registers has to be set and it takes lot of time. <br>
 As opposed to this the Phytec board is very well supported by RIOT. The communication methods are implemented for this board. Additional the implementation the board has a couple of sensors (picture above). So we need lesser space.
 
+We prepare a small comparision that shows the actual support of RIOT for the two boards:
+
+| Communication | Atmel samr21-xpro | Phytec PBA-D-01 PhyWave |
+|:--------------|:------------------|:------------------------|
+| I2C | X | - |
+| ADC | X | - |
+| UART | X | - |
+
 
 
