@@ -29,3 +29,6 @@ In the lab of our University we have a lot of Hardware given to realize our proj
 But to control and analyse physical options, we firstly have to choose a micro controller, that supports the sensors and actors.
 
 ## The following Microcontroller are available at our university:
+
+* phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module.
+       * ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard_2.png)
