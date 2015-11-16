@@ -57,9 +57,15 @@ We prepare a small comparision that shows the actual support of RIOT for the two
 
 | Communication | Atmel samr21-xpro | Phytec PBA-D-01 PhyWave |
 |:--------------|:------------------|:------------------------|
-| I2C | X | - |
-| ADC | X | - |
-| UART | X | - |
+| I2C | - | X |
+| ADC | - | X |
+| UART | - | X |
+
+As you can see the Phytec is much easier to use for our project. We decide to develope our solution with the phytec board.
+
+
+
+
 
 
 
