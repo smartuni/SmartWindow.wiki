@@ -30,5 +30,6 @@ But to control and analyse physical options, we firstly have to choose a micro c
 
 ## The following Microcontroller are available at our university:
 
-* phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module.
+* [phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Phytec-phyWAVE-KW22)
+
        * ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard_2.png)
