@@ -38,20 +38,20 @@ But to control and analyse physical options, we firstly have to choose a micro c
 
        * ![samr21-xpro](http://t3.gstatic.com/images?q=tbn:ANd9GcTdbgRUFLgLPWSYq6p26mR7wwikHnO4_vcEwRhwNZqmIHGUwVws3h2nfQ)
 
-At the beginning we are open minded and decide to test both boards. We discount the development of new drivers. The Atmel board isn't well supported by RIOT. There is no support for the sensors and actors.
-
-Lautstärke
-
-Luftqualität
-
-GPS
+At the beginning we are open minded and decide to test both boards. We discount the development of new drivers. 
 
 | Pysical Size | Peripherie | Communication   |
 |:-------------|:-----------|:----------------|
-| Temperature |MPL3115A2 | I2C			
-| Humidity |SEN0114	| ADC			
-| Sound |LMV324 Sparkfun Sound detector | ADC
-| Air Quality | MQ_135 Gas Sensor | ADC
-| Window DVRobot | GPS Receiver | UART
-			
+| Temperature |MPL3115A2 | I2C |	
+| Humidity |SEN0114	| ADC |		
+| Sound |LMV324 Sparkfun Sound detector | ADC |
+| Air Quality | MQ_135 Gas Sensor | ADC |
+| Window DVRobot | GPS Receiver | UART |
+
+As you can see, we need at least we need I2C, ADC and UART to get the sensors working.
+
+The Atmel board isn't well supported by RIOT. There is no support for the sensors and actors. At the beginning we try to program it by ourselves. But it is hard to find information which registers has to be set and it takes lot of time.
+As opposed to this the Phytec board is very well supported by RIOT. The communication methods are implemented for this board. Additional the implementation the board has a couple of sensors (picture above). So we need lesser space.
+
+
 
