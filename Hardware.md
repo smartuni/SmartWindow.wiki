@@ -1,4 +1,8 @@
-## [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors)
+## Selection of the Hardware
+In the lab of our University we have a lot of Hardware given to realize our project idea. At the beginning of our project we decided to analyse the temperature, the humidity, the noise and the air quality and control a window. So we need sensors and actors.
+
+
+## The following [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) are available at our University:
 
 * Temperature	
       * [MPL3115A2](https://github.com/smartuni/SmartWindow/wiki/MPL3115A2)
@@ -17,7 +21,11 @@
 
 ***
 
-## [Acuator](https://github.com/smartuni/SmartWindow/wiki/Acuator)
+## The following [Acuator](https://github.com/smartuni/SmartWindow/wiki/Acuator) are available at our University:
 
 * Servo
       * [SG90](https://github.com/smartuni/SmartWindow/wiki/SG90) Stepping motor
+
+But to control and analyse physical options, we firstly have to choose a micro controller, that supports the sensors and actors.
+
+## The following Microcontroller are available at our university:
