@@ -123,7 +123,7 @@ LINKFLAGS += -u _printf_float
 ```
 After adding the function printf shows float data.
 
-After compiling and flashing the digital outputs are shown on the shell. We calibrate the sound detector using mathematically methods. The digital output is calculated into Dezibel.
+After compiling and flashing the digital outputs are shown on the shell. We calibrate the sound detector using complex mathematically methods. The digital output is calculated into Dezibel.
 
 At least we have to import the SG90 stepping motor to control our window. The driver is implemented in RIOT, too. <br>
 You can find the code, here:
@@ -131,7 +131,7 @@ You can find the code, here:
 $(RIOTBASE)/tests/driver_server
 ```
 
-We copy it and add it to our main.c . Additionally we add the following line to our Makefile.c :+1: 
+We copy it and add it to our main.c . Additionally we add the following line to our Makefile.c : 
 ```bash
 USEMODULE += servo
 ```
