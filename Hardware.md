@@ -70,7 +70,7 @@ $(RIOTBASE)/tests/driver_mpl3115a2
 ```
 We copy the code and add it to our main.c .
 
-We add the following lines to Makefile.c :
+We add the following lines to our Makefile.c :
 ```bash
 FEATURES_REQUIRED = periph_i2c
 
