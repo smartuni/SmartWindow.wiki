@@ -68,6 +68,40 @@ You can find the drivers in your RIOT Directory:
 $(RIOTBASE)/tests/driver_hdc1000
 $(RIOTBASE)/tests/driver_mpl3115a2
 ```
+We copy the code and add it to our main.c .
+
+We add the following lines to Makefile.c .
+```bash
+FEATURES_REQUIRED = periph_i2c
+
+USEMODULE += mpl3115a2
+USEMODULE += hdc1000
+
+ifneq (,$(TEST_MPL3115A2_I2C))
+  CFLAGS += -DTEST_MPL3115A2_I2C=$(TEST_MPL3115A2_I2C)
+else
+  CFLAGS += -DTEST_MPL3115A2_I2C=I2C_0
+endif
+ifneq (,$(TEST_MPL3115A2_ADDR))
+  CFLAGS += -DTEST_MPL3115A2_ADDR=$(TEST_MPL3115A2_ADDR)
+else
+  CFLAGS += -DTEST_MPL3115A2_ADDR=0x60
+endif
+
+ifneq (,$(TEST_HDC1000_I2C))
+  CFLAGS += -DTEST_HDC1000_I2C=$(TEST_HDC1000_I2C)
+else
+  # set random default
+  CFLAGS += -DTEST_HDC1000_I2C=I2C_0
+endif
+ifneq (,$(TEST_HDC1000_ADDR))
+  CFLAGS += -DTEST_HDC1000_ADDR=$(TEST_HDC1000_ADDR)
+else
+  # set random default
+  CFLAGS += -DTEST_HDC1000_ADDR=0x43
+endif
+```
+
 
 
 
