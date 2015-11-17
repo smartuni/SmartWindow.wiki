@@ -57,6 +57,11 @@ We prepare a small comparision that shows the actual support of RIOT for the two
 
 As you can see the Phytec is much easier to use for our project. We decide to develope our solution with the phytec board.
 
+***
+
+## Implementation using phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor
+
+As shown below the using of the Phytec board has at the moment a couple of advantages. 
 
 
 
