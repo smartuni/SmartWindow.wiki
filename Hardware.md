@@ -103,7 +103,7 @@ endif
 ```
 After that you can compile the code with gcc and you get the temperatur, pressure and humidity.
 
-For measuring the sound and the air quality we use an external sensors. The sensors return an anlog signal which has to be converted into an digital value. For the conversion from analog into digital and reverse the Phytec board has special pins. We connect the output of both sensors to the board. Additionally we connect the power supply of the board to the sensors. <br>
+For measuring the sound and the air quality we use an external sensors. The sensors return an analog signal which has to be converted into an digital value. For the conversion from analog into digital and reverse the Phytec board has special pins. We connect the output of both sensors to the board. We use the "envelope" output of the sound sensor an the "aout" output of the air quality sensor. The envelope output traces the amplitude of the sound. It is simpler to use this completed output as program it by your own. Additionally we connect the power supply of the board to the sensors. <br>
 When the sensors are connected to the board, we can begin to include the drivers for the ADC. It is already implemented in RIOT, too.
 
 It can be found under:
@@ -114,9 +114,20 @@ $(RIOTBASE)/tests/periph_adc
 We add the copy the code and add it to our main.c .
 Additionally we add the following lines to our existing Makefile.c :
 ```bash
-$(RIOTBASE)/tests/periph_adc
+FEATURES_REQUIRED = periph_adc
 ```
-After compiling and flashing the digital outputs are shown on the display.
+
+When you want to use float data you have to add the following line into the Makefile.c :
+```bash
+LINKFLAGS += -u _printf_float
+```
+After adding the function printf shows float data.
+
+After compiling and flashing the digital outputs are shown on the shell. We calibrate the sound detector using mathematically methods. The digital output is calculated into Dezibel.
+
+At least we have to import the 
+
+
 
 
 
