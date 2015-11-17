@@ -103,7 +103,20 @@ endif
 ```
 After that you can compile the code with gcc and you get the temperatur, pressure and humidity.
 
+For measuring the sound and the air quality we use an external sensors. The sensors return an anlog signal which has to be converted into an digital value. For the conversion from analog into digital and reverse the Phytec board has special pins. We connect the output of both sensors to the board. Additionally we connect the power supply of the board to the sensors. <br>
+When the sensors are connected to the board, we can begin to include the drivers for the ADC. It is already implemented in RIOT, too.
 
+It can be found under:
+```bash
+$(RIOTBASE)/tests/periph_adc
+```
+
+We add the copy the code and add it to our main.c .
+Additionally we add the following lines to our existing Makefile.c :
+```bash
+$(RIOTBASE)/tests/periph_adc
+```
+After compiling and flashing the digital outputs are shown on the display.
 
 
 
