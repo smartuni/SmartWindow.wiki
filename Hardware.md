@@ -26,11 +26,11 @@ But to control and analyse physical options, we firstly have to choose a micro c
 
 * [phyWAVE-A-Eval-Board with equipped phyWAVE-KW22 processor/radio-module](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-Phytec-phyWAVE-KW22)
 
-       * ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard_2.png)
+       ![Phytec PBA-D-01 PhyWave](https://github.com/jremmert-phytec-iot/Pictures_Phytec_IOT/blob/master/EvalBoard_2.png)
 
 * [Atmel samr21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board%3A-SAMR21-xpro)
 
-       * ![samr21-xpro](http://t3.gstatic.com/images?q=tbn:ANd9GcTdbgRUFLgLPWSYq6p26mR7wwikHnO4_vcEwRhwNZqmIHGUwVws3h2nfQ)
+       ![samr21-xpro](http://t3.gstatic.com/images?q=tbn:ANd9GcTdbgRUFLgLPWSYq6p26mR7wwikHnO4_vcEwRhwNZqmIHGUwVws3h2nfQ)
 
 At the beginning we are open minded and decide to test both boards. We discount the development of new drivers. 
 
