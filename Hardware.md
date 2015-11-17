@@ -18,8 +18,7 @@ In the lab of our University we have a lot of Hardware given to realize our proj
 
 ## The following [Acuator](https://github.com/smartuni/SmartWindow/wiki/Acuator) are available at our University:
 
-* Servo
-      * [SG90](https://github.com/smartuni/SmartWindow/wiki/SG90) Stepping motor
+* Servo: [SG90](https://github.com/smartuni/SmartWindow/wiki/SG90) Stepping motor
 
 But to control and analyse physical options, we firstly have to choose a micro controller, that supports the sensors and actors.
 
