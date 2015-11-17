@@ -4,20 +4,15 @@ In the lab of our University we have a lot of Hardware given to realize our proj
 
 ## The following [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) are available at our University:
 
-* Temperature	
-      * [MPL3115A2](https://github.com/smartuni/SmartWindow/wiki/MPL3115A2)
+* Temperature: [MPL3115A2](https://github.com/smartuni/SmartWindow/wiki/MPL3115A2)
 
-* Humidity	
-      * [SEN0114](https://github.com/smartuni/SmartWindow/wiki/SEN0114)
+* Humidity: [SEN0114](https://github.com/smartuni/SmartWindow/wiki/SEN0114)
 
-* Noise		
-      * [LMV324](https://github.com/smartuni/SmartWindow/wiki/LMV324) Sparkfun Sound detector
+* Noise: [LMV324](https://github.com/smartuni/SmartWindow/wiki/LMV324) Sparkfun Sound detector
 	
-* Air Quality		
-      * [MQ_135](https://github.com/smartuni/SmartWindow/wiki/MQ_135) Gas Sensor	
+* Air Quality: [MQ_135](https://github.com/smartuni/SmartWindow/wiki/MQ_135) Gas Sensor	
 
-* GPS		
-      * DVRobot GPS Receiver
+* GPS: DVRobot GPS Receiver
 
 ***
 
