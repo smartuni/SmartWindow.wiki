@@ -27,7 +27,7 @@ First alarms had to be defined. To prevent the window from continuous opening an
 
 Only if the conditions outside are better then inside, it is useful to open the window.
 
-![Alarms](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Grenzwerte.jpg)
+![Alarms](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Grenzwerte.png)
 
 
 ***
@@ -38,4 +38,4 @@ The concept was designed as logic diagram.
 
 It consists two main states, the window is opened or closed. Between these states are the opening and closing states as well as the waiting states. 
 
-![Basic Concept](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Konzept.jpg)
+![Basic Concept](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Konzept.png)
