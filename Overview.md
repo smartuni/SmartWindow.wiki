@@ -9,7 +9,8 @@
 ***
 
 ## Tasks
-
+   
+   * [[Conceptual Design]] (Mailina)
    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)
    * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian, Sebastian)
    * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)
