@@ -23,4 +23,4 @@ The last question we asked ourselves was about the possibility to automate it. T
 * Tasks
 * Schedule
 
-[[**Hardware List**]]
+**[[Hardware List]]**
