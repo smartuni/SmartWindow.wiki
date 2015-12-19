@@ -9,16 +9,18 @@
 ***
 
 ## Tasks
-   
+
+[//]: # (comment...    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian, Sebastian)   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Patrick, Simon)   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastian, Sebastian)   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastian, Sebastian)   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)  end comment)
+
    * [[Conceptual Design]] (Mailina)
-   * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)
-   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian, Sebastian)
-   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)
-   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Patrick, Simon)
-   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastian, Sebastian)
-   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastian, Sebastian)
-   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)
-   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)
+   * [[Sensors]] (Sebastian, Sebastian)
+   * [[Communication Protocol]] (Patrick)
+   * [[Software Programming]] (Patrick, Simon)
+   * [[Actuator]] (Sebastian, Sebastian)
+   * [[Send and Recive]] (Sebastian, Sebastian)
+   * [[Model]] (Simon)
+   * [[Visualization]] (Mailina)
+
 
 ***
 
