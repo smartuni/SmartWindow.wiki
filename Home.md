@@ -17,10 +17,10 @@ The last question we asked ourselves was about the possibility to automate it. T
 
 ## Content
 
-[**Overview**](https://github.com/smartuni/SmartWindow/wiki/Overview)  
+[[**Overview**]]
 
 * Group
 * Tasks
 * Schedule
 
-[**Hardware List**](https://github.com/smartuni/SmartWindow/wiki/Hardware)
+[[**Hardware List**]]
