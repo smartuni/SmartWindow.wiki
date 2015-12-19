@@ -3,7 +3,7 @@
 ***
 
 ### [Overview](https://github.com/smartuni/SmartWindow/wiki/Overview)
-* Groupe
+* [[Group]]
 * Tasks
    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)
    * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors)
