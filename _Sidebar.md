@@ -6,7 +6,7 @@
 * [[Group]]
 * Tasks
    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning)
-   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors)
+   * [[Sensors]]
    * [[Communication Protocol]]
    * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming)
    * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator)
