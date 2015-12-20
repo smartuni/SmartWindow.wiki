@@ -2,7 +2,7 @@
 
 To follow these setup instructions you need a Raspberry Pi, an SD card, and the [6LoWPAN device](http://openlabs.co/store/Raspberry-Pi-802.15.4-radio).
 
-This is a run down of necessary steps to take to get the Raspberry Pi properly setup to work for the SmartWindow project. We need to install a proper OS(Raspbian) on the Pi, build a new kernel for our Pi to work with the 6LoWPAN radio, install a MySQL Database as well as some mysql client libraries, and install Flask for our web server.
+This is a run down of necessary steps to take to get the Raspberry Pi properly setup to work for the SmartWindow project. We need to install a proper OS (Raspbian) on the Pi, build a new kernel for our Pi to work with the 6LoWPAN radio, install a MySQL Database as well as some mysql client libraries, and install Flask for our web server.
 
 ## The Basics
 
