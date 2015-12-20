@@ -4,6 +4,7 @@
 
 ### [[Overview]]
 
+* [[RaspberryPi Setup]]
 * [[Group]]
 * Tasks
    * [[Conceptual Design]]
