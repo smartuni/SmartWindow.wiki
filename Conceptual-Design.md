@@ -46,6 +46,12 @@ Each Alarm also possesses a State. The State is shown at the visualization. It i
 
 The concept was designed as logic diagram. 
 
-It consists two main states, the window is opened or closed. Between these states are the opening and closing states as well as the waiting states. 
+It consists two main states, the window is opened (green) or closed (blue). We have four paths with different priorities. The priority declares which alarm is examined. If all alarms are examined, it is possible that the window could not close again. This would be caused by the unknown dependence of all alarm causes. 
+
+* Priority 0: Humidity
+* Priority 1: Temperature
+* Priority 2: Air Quality
+* Priority 3: All
+
 
 ![Basic Concept](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Konzept.png)
