@@ -4,9 +4,10 @@
 
 ### [[Overview]]
 
-* [[RaspberryPi Setup]]
+
 * [[Group]]
 * Tasks
+   * [[RaspberryPi Setup]]
    * [[Conceptual Design]]
    * [[Sensors]]
    * [[Communication Protocol]]
