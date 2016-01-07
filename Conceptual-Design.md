@@ -1,7 +1,5 @@
 ## Standards
 
-The window should stay at least 5 Minutes open, expact the wind is too strong.
-
 ### _Manuel_
 
 After choosing manuel on the homepage the window could be opened and closed by the buttons on the homepage as long as the wind is calm.
