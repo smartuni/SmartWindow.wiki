@@ -23,11 +23,21 @@ The maximal limit value for the noise is 60dB.
 
 ## Alarms 
 
-First alarms had to be defined. To prevent the window from continuous opening and closing the alarms has to be setted at the limit values and reseted at a mean normal value.
+First alarms had to be defined. To prevent the window from continuous opening and closing the alarms has to be setted at the limit values and reseted at a mean normal value. The Alarm is also resettet if the Outside Value and the Inside Value are the same.
 
 Only if the conditions outside are better then inside, it is useful to open the window.
 
-![Alarms](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Grenzwerte.png)
+Each Alarm also possesses a State. The State is shown at the visualization. It inherits three States: OK, Warning and Alarm. 
+
+![AirQuality](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/AirQuality.png)
+
+![Temperature](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Temperatur.png)
+
+![Humidity](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Humidity.png)
+
+![Noise](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Noise.png)
+
+![Wind](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Wind.png)
 
 
 ***
