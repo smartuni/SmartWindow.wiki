@@ -10,11 +10,11 @@ The best temperature for working is between 20°C and 26°C. The ideal temperatu
 
 The best humidity for working is between 30% and 65%. The ideal humidity is 50%.
 
-The maximal limit value for CO2 is 0,1 Vol. %.
+The maximal limit value for CO2 is 1 Vol. %.
 
-The maximal limit value for the wind is 20,8 m/s.
+The maximal limit value for the wind is 21 m/s.
 
-The maximal limit value for the noise is 60dB.
+The maximal limit value for the noise is 60 dB.
 
 
 ***
