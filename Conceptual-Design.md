@@ -6,15 +6,19 @@ After choosing manuel on the homepage the window could be opened and closed by t
 
 ### _Automatic_
 
-The best temperature for working is between 20°C and 26°C. The ideal temperature is 22°C.
+For Operating:
 
-The best humidity for working is between 30% and 65%. The ideal humidity is 50%.
+* The best temperature for working is between 20°C and 26°C. The ideal temperature is 22°C.
 
-The maximal limit value for CO2 is 1 Vol. %.
+* The best humidity for working is between 30% and 65%. The ideal humidity is 50%.
 
-The maximal limit value for the wind is 21 m/s.
+* The maximal limit value for CO2 is 1 Vol. %.
 
-The maximal limit value for the noise is 60 dB.
+Only for closing:
+
+* The maximal limit value for the wind is 21 m/s.
+
+* The maximal limit value for the noise is 60 dB.
 
 
 ***
