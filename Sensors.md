@@ -20,5 +20,4 @@ A Hookup Guide can be found [here] (https://learn.sparkfun.com/tutorials/sound-d
 * Air Quality		
       * [[MQ_135]] Gas Sensor	
 
-* GPS		
-      * DVRobot GPS Receiver
+
