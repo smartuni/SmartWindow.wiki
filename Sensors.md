@@ -3,7 +3,7 @@
 * Temperature	
       * [[MPL3115A2]]
 Sensor for measuring pressure in Pascal and temperature in °C.
-The digital output interface is a I^2C bus.
+The digital output interface is a I2C bus.
 
 * Humidity	
       * [[SEN0114]]
