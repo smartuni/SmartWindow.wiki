@@ -6,14 +6,16 @@
 * Temperature	
       * [[MPL3115A2]]
 Sensor for measuring pressure in Pascal and temperature in °C.
-The digital output interface is a I2C bus.
+The digital output interface is a I2C bus. The sensor is directly on the phytec board.
 
 * Humidity	
-      * [[SEN0114]]
+      * [[HDC100]]
+This sensor is for measuring the humdity and is directly build on the phytec board.
 
 * Noise		
       * [[LMV324]] Sparkfun Sound detector
-	
+This sensor board is a microphone ioard for measuring the sound.
+A Hookup Guide can be found [here] (https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide)
 * Air Quality		
       * [[MQ_135]] Gas Sensor	
 
