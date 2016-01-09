@@ -16,6 +16,7 @@ This sensor is for measuring the humdity and is directly build on the phytec boa
       * [[LMV324]] Sparkfun Sound detector
 This sensor board is a microphone ioard for measuring the sound.
 A Hookup Guide can be found [here] (https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide)
+
 * Air Quality		
       * [[MQ_135]] Gas Sensor	
 
