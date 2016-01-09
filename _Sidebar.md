@@ -17,5 +17,4 @@
       * SEN0114
       * LMV324
       * MQ_135
-      * SG90
 * [[Setting up sensor system]]
