@@ -7,8 +7,6 @@
 * [[RaspberryPi Setup]]
 * [[Conceptual Design]]
 * [[Communication Protocol]]
-* [[Software Programming]]
-* [[Send and Receive]]
 * [[Model]]
 * [[Visualization]]
 * [[Database]]
@@ -20,3 +18,4 @@
       * LMV324
       * MQ_135
       * SG90
+* [[Setting up sensor system]]
