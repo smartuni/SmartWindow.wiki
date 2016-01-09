@@ -16,7 +16,7 @@ The University has a lot of Hardware given to realize our project idea. At the b
 
 ***
 
-## The following [Acuator](https://github.com/smartuni/SmartWindow/wiki/Acuator) are available at:
+## The following [Actuator](https://github.com/smartuni/SmartWindow/wiki/Acuator) are available at:
 
 * Servo: [SG90](https://github.com/smartuni/SmartWindow/wiki/SG90) Stepping motor
 
