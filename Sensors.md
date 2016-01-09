@@ -2,6 +2,8 @@
 
 * Temperature	
       * [[MPL3115A2]]
+sfdkdopfk
+
 
 * Humidity	
       * [[SEN0114]]
