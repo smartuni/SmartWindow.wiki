@@ -10,15 +10,15 @@
 
 ## Tasks
 
-[//]: # (comment...    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian, Sebastian)   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Patrick, Simon)   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastian, Sebastian)   * [Send and Recive](https://github.com/smartuni/SmartWindow/wiki/SendRecive) (Sebastian, Sebastian)   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)  end comment)
+[//]: # (comment...    * [Concept Designing](https://github.com/smartuni/SmartWindow/wiki/ConceptDesigning) (Mailina)   * [Sensors](https://github.com/smartuni/SmartWindow/wiki/Sensors) (Sebastian H., Sebastian K.)   * [Communication Protocol](https://github.com/smartuni/SmartWindow/wiki/CommunicationProtocol) (Patrick)   * [Software Programming](https://github.com/smartuni/SmartWindow/wiki/SoftwareProgramming) (Sebastian H.)   * [Actuator](https://github.com/smartuni/SmartWindow/wiki/Actuator) (Sebastian H., Sebastian K.)   * [Send and Receive](https://github.com/smartuni/SmartWindow/wiki/SendReceive) (Sebastian H., Sebastian K.)   * [Model](https://github.com/smartuni/SmartWindow/wiki/Model) (Simon)   * [Visualization](https://github.com/smartuni/SmartWindow/wiki/Visualization) (Mailina)  end comment)
 
    * [[RaspberryPi Setup]] (Patrick)
    * [[Conceptual Design]] (Mailina)
-   * [[Sensors]] (Sebastian, Sebastian)
+   * [[Sensors]] (Sebastian H., Sebastian K.)
    * [[Communication Protocol]] (Patrick)
-   * [[Software Programming]] (Patrick, Simon)
-   * [[Actuator]] (Sebastian, Sebastian)
-   * [[Send and Recive]] (Sebastian, Sebastian)
+   * [[Software Programming]] (Sebastian H.)
+   * [[Actuator]] (Sebastian K., Sebastian H.)
+   * [[Send and Receive]] (Sebastian H., Sebastian K.)
    * [[Model]] (Simon)
    * [[Visualization]] (Mailina)
    * [[Database]] (Mailina)
