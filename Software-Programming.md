@@ -1,5 +1,5 @@
 ## Overview
-The implementation of the [[conceptual design]] is done with a moore machine. The implentation can be found [here](https://github.com/smartuni/SmartWindow/blob/master/RaspberryPi/Window_Controller/main_controller.cpp). It is made in the function decisionLoop(). The data is read peridically out of the database. It is checked if there is an alarm. Every state of the [[conceptual design]] get its own bool variable. Then the petri network is coded.
+The implementation of the [[conceptual design]] is done with a moore machine. The implentation can be found [here](https://github.com/smartuni/SmartWindow/blob/master/RaspberryPi/Window_Controller/main_controller.cpp). It is made in the function decisionLoop(). The data is read periodically out of the database. It is checked if there is an alarm. Every state of the [[conceptual design]] get its own bool variable. Then the petri network is coded.
 
 ```bash
 bool int = true; // set initialisation state
