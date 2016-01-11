@@ -119,13 +119,6 @@ while(1){
   ...
 
   // Assignments
-  if (init)
-  {
-    // if the machine is in the init, the raspberry sends a commando to close the window to the phytec
-    sw_send(DST_MULITCAST, "PUT_Win/Close");
-    sleep(5);
-  }
-
   if(state12)
   {
     // if the machine is in state12, the raspberry sends a commando to open the window to the phytec
@@ -133,9 +126,9 @@ while(1){
     sleep(5);
   }
 
-  if (state14)
+  if (state14 || init)
   {
-    // if the machine is in state12, the raspberry sends a commando to open the window to the phytec
+    // if the machine is in state12 or init, the raspberry sends a commando to open the window to the phytec
     sw_send(DST_MULITCAST, "PUT_Win/Close");
     sleep(5);
   }
