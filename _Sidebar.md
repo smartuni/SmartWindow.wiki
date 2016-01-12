@@ -18,4 +18,5 @@
       * SEN0114
       * LMV324
       * MQ_135
+* [[Setting up sensor and actor system]]
 * [[Setting up sensor system]]
