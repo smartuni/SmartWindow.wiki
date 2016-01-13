@@ -4,7 +4,7 @@ To have a visual demonstration of our working system, we build a model of our wi
 
 ##Things you need
 - aluminium profile rail
-- glass pane (better would be acryl)
+- glass pane (acryl would be better)
 - servomotor
 - counterbalance
 - 2 x butt hinges
