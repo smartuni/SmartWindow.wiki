@@ -10,7 +10,6 @@
 * [[Model]]
 * [[Visualization]]
 * [[Database]]
-* [[Microcontroller]]
 * [[Hardware List]]
    * [[Actuator]]
    * [[Sensors]]
