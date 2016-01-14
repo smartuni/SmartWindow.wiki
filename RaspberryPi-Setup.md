@@ -67,6 +67,26 @@ mysql> source /<path>/<to>/<sqlfile>.sql
 
 ## Setting up the Webserver
 
+To install python flask run the following commands:
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install python-pip
+sudo pip flask
+```
+
+To install database libary run the following commands:
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install python-mysqldb
+```
+
+We can now use python scrips with database connection. An script could be run with the following statement:
 
 
-
+```
+sudo python Webserver.py
+```
