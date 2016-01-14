@@ -13,7 +13,8 @@ The digital output interface is a I2C bus. The sensor is directly on the phytec 
 This sensor is for measuring the humdity and is directly build on the phytec board.
 
 * Noise		
-      * [[LMV324]] Sparkfun Sound detector
+      * [[SEN 12624]] Sparkfun Sound detector
+* ![Sound detector sparkfun SEN 12624] (https://github.com/smartuni/SmartWindow/doc/sound detector.jpg)
 This sensor board is a microphone ioard for measuring the sound.
 A Hookup Guide can be found [here] (https://learn.sparkfun.com/tutorials/sound-detector-hookup-guide)
 
