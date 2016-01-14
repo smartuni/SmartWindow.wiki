@@ -17,10 +17,21 @@ The last question we asked ourselves was about the possibility to automate it. T
 
 ## Content
 
-**[[Overview]]**
+** [[Overview]] **
 
-* Group
-* Tasks
-* Schedule
-
-**[[Hardware List]]**
+* [[RaspberryPi Setup]]
+* [[Conceptual Design]]
+* [[Software Programming]]
+* [[Communication Protocol]]
+* [[Model]]
+* [[Visualization]]
+* [[Database]]
+* [[Microcontroller]]
+* [[Hardware List]]
+   * [[Actuator]]
+   * [[Sensors]]
+      * MPL3115A2
+      * SEN0114
+      * LMV324
+      * MQ_135
+* [[Setting up sensor and actor system]]
