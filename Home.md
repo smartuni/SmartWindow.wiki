@@ -22,7 +22,6 @@ The last question we asked ourselves was about the possibility to automate it. T
 * [[RaspberryPi Setup]]
 * [[Conceptual Design]]
 * [[Software Programming]]
-* [[Communication Protocol]]
 * [[Model]]
 * [[Visualization]]
 * [[Database]]
