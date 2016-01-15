@@ -1,6 +1,6 @@
 ## General Information
 
-The database could be arranged with 'Datenbank_Tabellen.sql'. 
+The database could be arranged with 'database_tabel.sql'. 
 
 --------------
 
