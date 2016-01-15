@@ -30,7 +30,7 @@ It's value is represented in a relative humidity and is given in percantage (%).
 
          Lp is the sound pressure level in decibel (dB).  
 * Air Quality		
-      * [[MQ_135]] Gas Sensor
+      * [MQ_135](https://github.com/smartuni/SmartWindow/tree/master/Doc/Datasheets/air_quality)
 	
 
 
