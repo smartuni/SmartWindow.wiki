@@ -23,10 +23,3 @@
    * [[Visualization]] (Mailina)
    * [[Database]] (Mailina)
 
-***
-
-## Schedule
-
-![Schedule](https://raw.githubusercontent.com/smartuni/SmartWindow/master/Doc/Zeitplan.jpg)
-
-Version 1.0 - 2.10.2015
