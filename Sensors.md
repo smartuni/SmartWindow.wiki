@@ -9,7 +9,7 @@ Sensor for measuring pressure in Pascal and temperature in degree Celsius (°C).
 The digital output interface is a I2C bus. The sensor is directly on the phytec board.
 
 * Humidity	
-      * HDC100
+      * HDC1000
 This sensor is for measuring the humidity and is directly build on the phytec board.
 It's value is represented in a relative humidity and is given in percantage (%).
 * Noise		
